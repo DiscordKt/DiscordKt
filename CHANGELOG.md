@@ -1,5 +1,48 @@
 # Changelog
 
+## [0.27.0](https://github.com/DiscordKt/DiscordKt/compare/0.26.0...0.27.0) (2026-12-19)
+
+
+### Features
+
+* added DE enum variation ([51e7a9f](https://github.com/DiscordKt/DiscordKt/commit/51e7a9fe37c980f215b36a5eb619b3cfd4c5ffc1))
+* german locales ([2eb788b](https://github.com/DiscordKt/DiscordKt/commit/2eb788b2a4e8d09b3d34f1bffd8b1cc498633143))
+* Include Arrow in downstream projects ([b70eb5d](https://github.com/DiscordKt/DiscordKt/commit/b70eb5d476430d5cd30d88eb1cc2bacb14ad4041))
+
+
+### Bug Fixes
+
+* Dokka publication ([226f2f0](https://github.com/DiscordKt/DiscordKt/commit/226f2f09c9656fe4969f72787e4608a0ab486bb2))
+* Locale syntax error ([fef99b3](https://github.com/DiscordKt/DiscordKt/commit/fef99b3b90865361ea15ce8f500d4dddf96fe0cd))
+
+
+### Miscellaneous Chores
+
+* Dependency updates ([44db9d1](https://github.com/DiscordKt/DiscordKt/commit/44db9d1e4bb6aca36f767ea239f82da79b508a9a))
+* Generate 0.27.0 files ([314d944](https://github.com/DiscordKt/DiscordKt/commit/314d9448cc0309e6ea3c20f827b36a7284a2412a))
+* Gradle 9.9.4 ([1029def](https://github.com/DiscordKt/DiscordKt/commit/1029def7ede70adab363ef096a6d104e87733af7))
+* Kord 0.18.1 ([f83e9a0](https://github.com/DiscordKt/DiscordKt/commit/f83e9a00fe5a6603d045b000368a032876597001))
+
+
+### Documentation
+
+* Add missing documentation ([13f5ef4](https://github.com/DiscordKt/DiscordKt/commit/13f5ef45e8b020ee17b4d5a9b89f6fe5161d082d))
+
+
+### Code Refactoring
+
+* Replace Success/Error with Arrow Either ([ae7b562](https://github.com/DiscordKt/DiscordKt/commit/ae7b562f1e6661d4cfd2fe4a808c0296200ccef1))
+
+
+### Build System
+
+* Gradle 9.4.0 ([f973830](https://github.com/DiscordKt/DiscordKt/commit/f97383098ba8ee9631eef73ae81ebd8c450ab46b))
+
+
+### Continuous Integration
+
+* Remove file generation step ([373fa00](https://github.com/DiscordKt/DiscordKt/commit/373fa00fa200f7daab09063381ff20202cdcb28a))
+
 ## [0.26.0](https://github.com/DiscordKt/DiscordKt/compare/0.25.1...0.26.0) (2026-03-04)
 
 
