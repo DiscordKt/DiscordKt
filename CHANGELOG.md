@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.27.1](https://github.com/DiscordKt/DiscordKt/compare/0.27.0...0.27.1) (2026-12-19)
+
+
+### Continuous Integration
+
+* Pull request pipeline ([2b15358](https://github.com/DiscordKt/DiscordKt/commit/2b15358fcaf78ba47156a047982fa3dea3a12eed))
+
 ## [0.27.0](https://github.com/DiscordKt/DiscordKt/compare/0.26.0...0.27.0) (2026-12-19)
 
 
