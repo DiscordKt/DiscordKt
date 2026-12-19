@@ -3,8 +3,8 @@ object Constants {
     const val projectDescription = "A Discord bot framework for Kotlin."
     const val projectUrl = "https://github.com/discordkt/$projectName/"
 
-    const val kotlin = "2.3.10"
-    const val dokka = "2.1.0"
+    const val kotlin = "2.5.0"
+    const val dokka = "2.3.1"
     const val kord = "0.18.1"
 }
 

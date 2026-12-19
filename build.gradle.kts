@@ -10,10 +10,10 @@ plugins {
     id("org.jetbrains.dokka") version Constants.dokka
 
     //Publishing
-    id("com.vanniktech.maven.publish") version "0.36.0"
+    id("com.vanniktech.maven.publish") version "0.37.0"
 
     //Misc
-    id("com.github.ben-manes.versions") version "0.53.0"
+    id("io.github.ben-manes.versions") version "0.67.0"
 }
 
 repositories {
@@ -23,11 +23,11 @@ repositories {
 dependencies {
     api("dev.kord:kord-core:${Constants.kord}")
     api("dev.kord.x:emoji:0.5.0")
-    api("org.slf4j:slf4j-simple:2.0.17")
-    api("io.arrow-kt:arrow-core:2.2.2")
+    api("org.slf4j:slf4j-simple:2.0.20")
+    api("io.arrow-kt:arrow-core:2.4.0")
 
     implementation("org.reflections:reflections:0.10.2")
-    implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.10.0")
+    implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.13.0")
 
     testImplementation("io.kotest:kotest-runner-junit5:6.1.6")
     testImplementation("io.mockk:mockk:1.14.9")
@@ -37,7 +37,7 @@ dependencies {
 tasks {
     kotlin {
         explicitApi()
-        jvmToolchain(11)
+        jvmToolchain(17)
     }
 
     test {
