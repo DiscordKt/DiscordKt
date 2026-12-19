@@ -26,13 +26,13 @@ public enum class Language(public val locale: Locale) {
      * Spanish
      * @sample me.jakejmattson.discordkt.locale.LocaleES
      */
-    ES(LocaleES());
+    ES(LocaleES()),
     
     /**
      * German
-     * @sample me.jakejmattson.discordkt.locale.LocaleES
+     * @sample me.jakejmattson.discordkt.locale.LocaleDE
      */
-    DE(LocaleDE())
+    DE(LocaleDE());
 }
 
 /**
